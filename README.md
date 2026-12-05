@@ -35,6 +35,21 @@ It includes work on data wrangling, feature engineering, exploratory analysis, a
 - **Assignment 10:** Random Forest and GBDT  
   [5_01_Random_Forest_and_GBDT_COMPLETED.ipynb](./Assignment_1/5_01_Random_Forest_and_GBDT_COMPLETED.ipynb)
 
+- **Assignment 11:** Modelling Hackathon  
+  [5_02_Modelling_Hackathon_COMPLETED.ipynb](./Assignment_1/5_02_Modelling_Hackathon_COMPLETED.ipynb)
+
+- **Assignment 12:** Logistic Regression in PyTorch  
+  [6_01_logistic_regression_in_pytorch_COMPLETED.ipynb](./Assignment_1/6_01_logistic_regression_in_pytorch_COMPLETED.ipynb)
+
+- **Assignment 13:** Deep Neural Networks (DNN) 101  
+  [6_02_DNN_101_COMPLETED.ipynb](./Assignment_1/6_02_DNN_101_COMPLETED.ipynb)
+
+- **Assignment 14:** Machine Learning in Practice  
+  [6_03_ML_in_practice_COMPLETED.ipynb](./Assignment_1/6_03_ML_in_practice_COMPLETED.ipynb)
+
+- **Assignment 15:** Convolutional Neural Networks (CNNs)  
+  [7_01_convolutional_neural_networks_COMPLETED.ipynb](./Assignment_1/7_01_convolutional_neural_networks_COMPLETED.ipynb)
+
 
 ## Learning Objectives
 - Build practical skills in data wrangling and preparation using pandas
